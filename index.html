@@ -3,72 +3,144 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="color-scheme" content="dark">
-  <title>The League — Privacy Policy</title>
+  <meta name="color-scheme" content="light dark">
+  <title>League HQ — Privacy Policy</title>
   <style>
-    :root { color-scheme: dark; font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
-    body { margin: 0; background: #060914; color: #e8ecf8; line-height: 1.65; }
-    main { width: min(760px, calc(100% - 40px)); margin: 0 auto; padding: 64px 0 96px; }
-    h1, h2 { color: #fff; line-height: 1.2; }
-    h1 { font-size: clamp(2rem, 7vw, 3.6rem); margin-bottom: .25rem; }
-    h2 { margin-top: 2.25rem; font-size: 1.25rem; }
-    p, li { color: #bcc5dc; }
-    a { color: #8fa8ff; }
-    .eyebrow { color: #8fa8ff; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: .75rem; }
-    .updated { color: #77839f; margin-top: 0; }
-    .card { margin-top: 2rem; padding: 1.25rem 1.4rem; border: 1px solid #27304c; border-radius: 16px; background: #0d1222; }
+    :root {
+      color-scheme: light dark;
+      --paper: #f4f0e7; --raised: #fffdf9; --ink: #1c1b18; --ink-2: #4f4b43; --muted: #6b655c;
+      --brand: #316b74; --hairline: #d9d3c6;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root { --paper: #171614; --raised: #201f1c; --ink: #f1ece2; --ink-2: #bab3a6; --muted: #9c9487; --brand: #8fc3c9; --hairline: #3a3833; }
+    }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.65; }
+    main { width: min(760px, calc(100% - 32px)); margin: 0 auto; padding: 56px 0 96px; }
+    h1, h2, h3 { color: var(--ink); line-height: 1.2; }
+    h1 { font-size: clamp(2rem, 7vw, 3.2rem); margin: 0 0 .25rem; }
+    h2 { margin-top: 2.5rem; font-size: 1.3rem; padding-top: 1.25rem; border-top: 1px solid var(--hairline); }
+    h3 { margin: 1.5rem 0 .25rem; font-size: 1.05rem; }
+    p, li { color: var(--ink-2); }
+    li { margin: .35rem 0; }
+    strong { color: var(--ink); }
+    a { color: var(--brand); font-weight: 600; }
+    .eyebrow { color: var(--brand); font-weight: 700; letter-spacing: .16em; text-transform: uppercase; font-size: .75rem; margin: 0 0 .5rem; }
+    .updated { color: var(--muted); margin-top: 0; }
+    .card { margin-top: 1.75rem; padding: 1.1rem 1.3rem; border: 1px solid var(--hairline); border-radius: 16px; background: var(--raised); }
+    .card ul { margin: .5rem 0 0; padding-left: 1.2rem; }
+    .path { font-weight: 700; color: var(--ink); white-space: nowrap; }
   </style>
 </head>
 <body>
   <main>
-    <p class="eyebrow">The League</p>
+    <p class="eyebrow">League HQ</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective October 13, 2026</p>
+    <p class="updated">Effective December 11, 2026</p>
 
     <div class="card">
-      <strong>Short version:</strong> The League HQ is a fantasy-football companion for Sleeper leagues. It uses the minimum account and league data needed to provide the app, does not sell personal data, and does not contain advertising.
+      <strong>The short version</strong>
+      <ul>
+        <li>League HQ is a fantasy football companion app for Sleeper leagues.</li>
+        <li>We keep what the app needs to work: your email and sign-in, the Sleeper league you connect, and what you post.</li>
+        <li>What you post in your league (Trash Talk messages, Desk posts) is seen by the other members of that league.</li>
+        <li>Some features use an AI service run by Anthropic. This page says exactly what is sent and when.</li>
+        <li>No ads, no selling your information, and no outside analytics or tracking tools.</li>
+        <li>You can delete your account in the app at any time.</li>
+      </ul>
     </div>
 
-    <h2>Information we collect</h2>
+    <h2>Who we are</h2>
+    <p>“League HQ”, “we” and “us” mean the League HQ app (on iPhone and on the web) and the person who runs it. League HQ is independent: it isn’t made by, or affiliated with, Sleeper, the NFL or any team. Questions about this policy go to <a href="mailto:jjgcallen11@gmail.com?subject=League%20HQ%20privacy">jjgcallen11@gmail.com</a>.</p>
+
+    <h2>What we collect</h2>
+
+    <h3>Your account</h3>
     <ul>
-      <li><strong>Account information:</strong> email address, an internal account identifier, and authentication credentials handled by Supabase. The developer cannot read your password.</li>
-      <li><strong>League information:</strong> your Sleeper username, league and franchise connection, and public fantasy-football data such as rosters, matchups, transactions, standings, and player statistics.</li>
-      <li><strong>Optional profile content:</strong> a profile photo and team customization you choose to save. A device copy may remain cached after sign-out until you remove it or clear the app's data.</li>
-      <li><strong>Feature-usage records:</strong> limited records needed to operate and rate-limit AI features, including the member, feature, time, model, and token counts. Ask the Desk conversation text is not retained in this usage ledger.</li>
-      <li><strong>Operational information:</strong> service providers may process standard network and security information, such as IP address and request logs, to deliver and protect the service.</li>
+      <li>Your <strong>email address</strong> and <strong>password</strong>. Sign-in is handled by Supabase, and your password is stored scrambled (hashed): nobody at League HQ can read it.</li>
+      <li>An account number the app uses internally, and the date you agreed to the Terms of Use.</li>
     </ul>
 
-    <h2>How we use information</h2>
-    <p>We use this information to authenticate members, connect each member to the correct franchise, sync profile photos, display league analysis, operate trade and Ask the Desk features, prevent abuse, troubleshoot failures, and maintain the security of the app.</p>
+    <h3>Your Sleeper league</h3>
+    <ul>
+      <li>The <strong>Sleeper username or league</strong> you connect, and which team in it is yours. We never ask for your Sleeper password.</li>
+      <li>The league’s information from Sleeper: rosters, matchups, scores, trades, draft picks, standings, team names and each member’s Sleeper display name. This is information Sleeper makes available about the league; League HQ saves a copy so it can show history and analysis.</li>
+    </ul>
 
-    <h2>Sharing and service providers</h2>
-    <p>We do not sell personal data or share it for advertising. Data is processed only as needed by services that operate the app: Supabase for authentication, database, storage, and edge functions; Sleeper as the source of public league data; Anthropic for requested AI answers and league analysis; Vercel for web hosting where used; and Apple or Google for app distribution and store purchases. These providers process data under their own terms and privacy commitments.</p>
+    <h3>What you post</h3>
+    <ul>
+      <li><strong>Trash Talk</strong>: your messages, replies and emoji reactions, shown with your display name to the members of that league. We also keep the reports you make, the members you mute, and when you last read the chat.</li>
+      <li><strong>The Desk</strong>: posts and replies you put on your league’s Desk, and story ideas you send to the Desk.</li>
+      <li>Other things you choose to add: team nicknames, notes, saved players, teams you follow and trade ideas.</li>
+    </ul>
 
-    <h2>AI processing and your choices</h2>
-    <p>Before using personal AI answers in the updated app, you choose whether to allow your question, recent conversation and relevant Sleeper league context to be sent to Anthropic. Context can include rosters, trades, matchups, team names and manager display names. Do not include sensitive personal information in a question. You can withdraw this permission in Profile → AI answers; the choice is stored per account on that device, and free league browsing remains available. Existing shared Desk summaries are generated from league information and may be stored for reuse. AI can make mistakes.</p>
-    <p>Anthropic processes API requests under its commercial service terms and privacy practices. See <a href="https://www.anthropic.com/legal/privacy">Anthropic's privacy policy</a>. We do not promise that withdrawing consent removes information already processed by a service provider.</p>
-    <h2>Notifications, saved content and usage</h2>
-    <p>If you enable notifications, we store the device's push token and selected league notification preferences. Apple delivers iPhone notifications. Saved players, followed teams, trade ideas, appearance choices and limited feature-use events help provide and improve the app. You can change notification permission in iPhone Settings. Face ID and device-passcode verification happen on your device; we do not receive or store your biometric data.</p>
-    <h2>Subscriptions</h2>
-    <p>Desk Plus is an optional monthly subscription offered through Apple's in-app purchase system when available. Apple handles payment details; we receive verified purchase identifiers, subscription dates and status, and record AI allowance usage to provide paid access and prevent abuse. We do not receive your full payment-card number. The purchase screen shows the price and included allowance before you subscribe. Cancel or manage your subscription in Apple subscription settings.</p>
-    <h2>Data security and retention</h2>
-    <p>Network traffic is encrypted in transit. Database access is restricted with authentication and row-level authorization. Account and membership data is retained while the account is active. Security, invite-attempt, and AI-usage records may be retained for abuse prevention, auditing, and cost reconciliation. Invite-attempt records are automatically pruned. We keep information only as long as reasonably needed for these purposes.</p>
+    <h3>Your profile photo</h3>
+    <p>If you add a profile photo, it is stored privately on your account so it comes back on a new phone. Only your own account can see it. A copy stays on your device until you remove it or delete the app.</p>
 
-    <h2 id="account-deletion">Your choices and account deletion</h2>
-    <p>You may remove an optional profile photo in the app. To permanently delete your account, open <strong>Profile → Delete account → Delete my account</strong> and confirm the deletion. If you are a league’s commissioner, the member who has been in the league longest takes over. Your league and its history remain available to its other members.</p>
-    <p>If you cannot access the app, email <a href="mailto:jjgcallen11@gmail.com?subject=The%20League%20account%20deletion">jjgcallen11@gmail.com</a> from the email address associated with your account and request account deletion. Account deletion removes the authentication account, linked membership and associated subscription records. Deleting an account or the app does not cancel an Apple subscription; cancel it separately in Apple subscription settings to stop renewal. Limited de-identified operational or usage records may remain where needed for security, abuse prevention, and accounting.</p>
+    <h3>Phone alerts</h3>
+    <p>If you turn on notifications, we store your phone’s notification address (a “push token” from Apple), which leagues and alerts you chose, and your quiet hours. Apple delivers the alerts to your iPhone.</p>
+
+    <h3>Records that keep the app running</h3>
+    <ul>
+      <li><strong>AI use</strong>: which AI feature was used, when, the AI model, its size and cost. We use this to keep within spending limits and the free AI allowance. It does not include what you asked.</li>
+      <li><strong>Feature counts</strong>: a daily count, per league, of which parts of the app were used (for example “Desk opened” or “trade analysed”). A per-member tally used to stop overuse is deleted the next day.</li>
+      <li><strong>Server logs</strong>: our service providers keep standard technical records, such as IP addresses and request times, to deliver the app and protect it from abuse.</li>
+    </ul>
+    <p>League HQ contains <strong>no advertising and no third-party analytics, tracking or crash-reporting tools</strong>.</p>
+
+    <h3>Kept only on your phone</h3>
+    <p>Face ID or passcode checks happen on your device; we never receive your face data. Your colour scheme, motion setting and your AI answers choice are also stored on the device.</p>
+
+    <h2 id="ai">How League HQ uses AI</h2>
+    <p>Several features are written by AI models from <strong>Anthropic</strong>. Here is each one, what is sent, and whether you can turn it off.</p>
+    <ul>
+      <li><strong>Ask the Desk and written trade analysis.</strong> Only after you switch on <span class="path">AI answers</span> in Profile. Sent: your question, the recent conversation, and the league information needed to answer it (rosters, trades, matchups, team names and members’ display names). We don’t save your questions or the answers in our database; a written trade verdict may be saved so it can be shown again. You can switch AI answers off at any time in Profile.</li>
+      <li><strong>The Trash Talk safety check.</strong> Every Trash Talk message is checked for slurs, threats, sexual content and real-world harm before it is posted. Only the message text is sent: not your name, email, league or account. A message the check holds back isn’t posted, and the league’s commissioner can see who sent it. If the check can’t run, the message posts and is marked for the commissioner to look at. This check can’t be turned off, because it keeps abuse out of the league.</li>
+      <li><strong>Story ideas you send to the Desk.</strong> Your idea is sent with your league’s information so the Desk can check it and write it up. The finished story appears on your league’s Desk.</li>
+      <li><strong>The Desk’s own stories and Sleeper alerts.</strong> League HQ writes Desk stories, game-day stories and league alerts automatically from each connected league’s information. What is sent includes team names and members’ Sleeper display names. This describes the league as a whole, so it doesn’t depend on anyone’s AI answers switch.</li>
+      <li><strong>NFL news.</strong> To find big NFL stories, the Desk searches public news on the web. No member information is sent for this.</li>
+    </ul>
+    <p>Please don’t put sensitive personal information in a question, message or story idea. AI can be wrong: treat its answers as opinion, not fact. Anthropic handles this information under its commercial terms; see <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a>. Turning AI answers off stops new questions being sent; it can’t recall information already sent.</p>
+
+    <h2>Who we share information with</h2>
+    <p>We don’t sell your information or share it for advertising. It is shared only in these ways:</p>
+    <ul>
+      <li><strong>The other members of your league</strong> see what you post there, your team, and your Sleeper display name.</li>
+      <li><strong>Supabase</strong> runs our accounts, database, photo storage and server programs.</li>
+      <li><strong>Anthropic</strong> provides the AI features described above.</li>
+      <li><strong>Apple</strong> distributes the iPhone app and delivers notifications.</li>
+      <li><strong>Vercel</strong> hosts the League HQ website.</li>
+      <li><strong>Sleeper</strong> is where league information comes from. The app asks Sleeper for the league you connect; your League HQ posts and account are not sent to Sleeper.</li>
+      <li><strong>FantasyCalc</strong> (trade values) and <strong>SportsDataIO</strong> (player photos) supply football data. We send them nothing about you.</li>
+    </ul>
+    <p>We may also share information if the law requires it, or to protect members from abuse.</p>
+
+    <h2>How long we keep it, and how it’s protected</h2>
+    <p>Information is sent over encrypted connections. Each member can reach only their own account and the leagues they belong to. We keep your account and posts while your account exists. League information from Sleeper stays with the league, so its history keeps working for the other members. AI-use and security records are kept as long as needed for spending limits, abuse prevention and accounting.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>AI answers</strong>: switch it on or off in <span class="path">Profile → AI answers</span>.</li>
+      <li><strong>Notifications</strong>: choose alerts in <span class="path">Profile → Notifications</span>, or turn them off in your iPhone’s Settings.</li>
+      <li><strong>Trash Talk</strong>: press and hold a message to remove your own, mute a member, or report it.</li>
+      <li><strong>Profile photo</strong>: remove it in Profile at any time.</li>
+    </ul>
+
+    <h2 id="account-deletion">Deleting your account</h2>
+    <p>Open <span class="path">Profile → Account → Delete account</span>, tap <strong>Delete my account</strong>, then tap again to confirm. It happens straight away and can’t be undone.</p>
+    <p><strong>Deleting removes:</strong> your sign-in (email and password), your profile photo, your link to your team and your Sleeper connection, your Trash Talk messages, reactions, reports and mutes, your Desk posts, replies and story ideas, your saved players, follows and trade ideas, and your phone alert registration and settings.</p>
+    <p><strong>What stays:</strong> your league and its history, which come from Sleeper and belong to every member (including your team and Sleeper display name there); stories the Desk has already published to the league, including one written from your idea; and AI-use records, with your account removed from them. If you are a league’s only commissioner, the member who has been in that league longest takes over.</p>
+    <p>If you can’t get into the app, email <a href="mailto:jjgcallen11@gmail.com?subject=League%20HQ%20account%20deletion">jjgcallen11@gmail.com</a> from your account’s email address and ask for your account to be deleted.</p>
 
     <h2>Children</h2>
-    <p>The League HQ is not directed to children under 13. The App Store listing provides its content age rating.</p>
+    <p>League HQ is not meant for children. You must be at least 13 to use it.</p>
 
-    <h2>Changes</h2>
-    <p>We may update this policy when the app's data practices change. The effective date above will be updated when that happens.</p>
+    <h2>Changes to this policy</h2>
+    <p>If the way League HQ uses information changes, we will update this page and the date at the top.</p>
 
-    <h2 id="support">Support</h2>
-    <p>For sign-in, Sleeper connections, inaccurate or offensive AI content, subscriptions, or deletion help, email <a href="mailto:jjgcallen11@gmail.com?subject=League%20HQ%20support">jjgcallen11@gmail.com</a>. Include the app version and a description of the issue; do not send your password or payment-card details. For Apple refunds, use <a href="https://reportaproblem.apple.com/">Apple's refund request service</a>.</p>
+    <h2 id="support">Support and contact</h2>
+    <p>For help with signing in, connecting a Sleeper league, deleting your account, privacy questions, or to report offensive content or a wrong AI answer, email <a href="mailto:jjgcallen11@gmail.com?subject=League%20HQ%20support">jjgcallen11@gmail.com</a>. Tell us the app version (shown at the bottom of Profile) and what happened. Never send your password.</p>
     <p><a href="https://fantasycalc.com/">Values powered by FantasyCalc</a>.</p>
-    <h2>Contact</h2>
-    <p>Questions or privacy requests may be sent to <a href="mailto:jjgcallen11@gmail.com">jjgcallen11@gmail.com</a>.</p>
   </main>
 </body>
 </html>
