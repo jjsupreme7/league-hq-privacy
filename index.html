@@ -29,50 +29,52 @@
     .updated { color: var(--muted); margin-top: 0; }
     .card { margin-top: 1.75rem; padding: 1.1rem 1.3rem; border: 1px solid var(--hairline); border-radius: 16px; background: var(--raised); }
     .card ul { margin: .5rem 0 0; padding-left: 1.2rem; }
-    .path { font-weight: 700; color: var(--ink); white-space: nowrap; }
+    .path { font-weight: 700; color: var(--ink); }
   </style>
 </head>
 <body>
   <main>
     <p class="eyebrow">League HQ</p>
     <h1>Privacy Policy</h1>
-    <p class="updated">Effective December 11, 2026</p>
+    <p class="updated">Updated December 23, 2026</p>
 
     <div class="card">
       <strong>The short version</strong>
       <ul>
         <li>League HQ is a fantasy football companion app for Sleeper leagues.</li>
-        <li>We keep what the app needs to work: your email and sign-in, the Sleeper league you connect, and what you post.</li>
-        <li>What you post in your league (Trash Talk messages, Desk posts) is seen by the other members of that league.</li>
-        <li>Some features use an AI service run by Anthropic. This page says exactly what is sent and when.</li>
+        <li>We keep your account details, a copy of the Sleeper leagues you connect and what you post.</li>
+        <li>Members of your league can see your published Trash Talk messages, Desk posts and replies.</li>
+        <li>Anthropic checks the words you post for abuse and helps write league stories. You choose whether to use AI answers. <a href="#ai">See what we send to Anthropic</a>.</li>
         <li>No ads, no selling your information, and no outside analytics or tracking tools.</li>
-        <li>You can delete your account in the app at any time.</li>
+        <li>You can <a href="#account-deletion">delete your account</a> in the app or <a href="#support">contact support</a>.</li>
       </ul>
     </div>
 
     <h2>Who we are</h2>
-    <p>“League HQ”, “we” and “us” mean the League HQ app (on iPhone and on the web) and the person who runs it. League HQ is independent: it isn’t made by, or affiliated with, Sleeper, the NFL or any team. Questions about this policy go to <a href="mailto:jjgcallen11@gmail.com?subject=League%20HQ%20privacy">jjgcallen11@gmail.com</a>.</p>
+    <p>“League HQ”, “we” and “us” mean the League HQ app (on iPhone and on the web) and the person who runs it. League HQ is independent of Sleeper, the NFL and its teams. Send privacy questions to <a href="mailto:jjgcallen11@gmail.com?subject=League%20HQ%20privacy">jjgcallen11@gmail.com</a>.</p>
 
     <h2>What we collect</h2>
 
     <h3>Your account</h3>
     <ul>
-      <li>Your <strong>email address</strong> and <strong>password</strong>. Sign-in is handled by Supabase, and your password is stored scrambled (hashed): nobody at League HQ can read it.</li>
+      <li>Your <strong>email address</strong> and <strong>password</strong>. Supabase handles sign-in and stores a one-way code made from your password to check it when you return.</li>
       <li>An account number the app uses internally, and the date you agreed to the Terms of Use.</li>
     </ul>
 
     <h3>Your Sleeper league</h3>
     <ul>
-      <li>The <strong>Sleeper username or league</strong> you connect, and which team in it is yours. We never ask for your Sleeper password.</li>
-      <li>The league’s information from Sleeper: rosters, matchups, scores, trades, draft picks, standings, team names and each member’s Sleeper display name. This is information Sleeper makes available about the league; League HQ saves a copy so it can show history and analysis.</li>
+      <li>Your <strong>Sleeper username</strong>, the leagues you connect and which team is yours. We never ask for your Sleeper password.</li>
+      <li>To verify a team, we may ask you to add a short code to its name in Sleeper. Others in that league can see it. After we check the name, you can remove the code. We save which League HQ account verified which Sleeper user, in which league and when.</li>
+      <li>We save rosters, matchups, scores, trades, draft picks, standings, team names and members’ Sleeper display names so you can see league history and analysis.</li>
     </ul>
 
     <h3>What you post</h3>
     <ul>
-      <li><strong>Trash Talk</strong>: your messages, replies and emoji reactions, shown to the members of that league under your team’s name (or your Sleeper display name if you have no team). We also keep the reports you make, the members you mute, and when you last read the chat.</li>
-      <li><strong>The Desk</strong>: posts and replies you put on your league’s Desk (shown under your Sleeper display name), and story ideas you send to the Desk.</li>
-      <li><strong>Trades</strong>: your comments and votes on your league’s trades.</li>
-      <li>Other things you choose to save: players and cards, teams you follow, trade ideas and written trade verdicts.</li>
+      <li><strong>Trash Talk.</strong> We keep your messages, replies and emoji reactions, and when you last read the chat. Members see messages under your team’s name or, if you have no team, your Sleeper display name.</li>
+      <li><strong>The Desk.</strong> We keep your posts and replies, shown under your Sleeper display name, and story ideas you send to the Desk.</li>
+      <li><strong>Reports and blocks.</strong> We keep the reports you make, including the reason and any note you add, and a list of people you block in each league.</li>
+      <li><strong>Trades.</strong> We keep your votes on trades. Trade comments are closed. Earlier comments stay on file until you delete your account, but other members can no longer open them in League HQ.</li>
+      <li>We save the players, cards and trade ideas you choose to keep, teams you follow and written trade verdicts.</li>
     </ul>
 
     <h3>Your profile photo</h3>
@@ -83,57 +85,62 @@
 
     <h3>Records that keep the app running</h3>
     <ul>
-      <li><strong>AI use</strong>: which AI feature was used, when, the AI model, its size and cost. We use this to keep within spending limits and the free AI allowance. It does not include what you asked.</li>
-      <li><strong>Feature counts</strong>: a daily count, per league, of which parts of the app were used (for example “Desk opened” or “trade analysed”). A per-member tally used to stop overuse is deleted the next day.</li>
-      <li><strong>Server logs</strong>: our service providers keep standard technical records, such as IP addresses and request times, to deliver the app and protect it from abuse.</li>
+      <li><strong>AI use.</strong> We record when you use a feature, which AI model runs, and the size and cost of each request. We use these records to stay within spending limits and manage the free allowance. They don’t include your questions.</li>
+      <li><strong>Feature counts.</strong> We count how often each league uses features such as the Desk and trade analysis. We keep a separate tally for each member to prevent overcounting and clear that tally the next day.</li>
+      <li><strong>Server logs.</strong> Our service providers keep technical records, such as IP addresses and request times, to deliver the app and protect it from abuse.</li>
     </ul>
     <p>League HQ contains <strong>no advertising and no third-party analytics, tracking or crash-reporting tools</strong>.</p>
 
     <h3>Kept only on your phone</h3>
-    <p>Face ID or passcode checks happen on your device; we never receive your face data. Your colour scheme, motion setting and your AI answers choice are also stored on the device (so the AI answers choice applies to your account on that phone).</p>
+    <p>Face ID and passcode checks happen on your device. We never receive your face data. Your colour scheme, motion setting and AI answers choice also stay on your device. If you use another phone, you choose whether to allow AI answers there too.</p>
 
     <h2 id="ai">How League HQ uses AI</h2>
-    <p>Several features are written by AI models from <strong>Anthropic</strong>. Here is each one, what is sent, and whether you can turn it off.</p>
+    <p><strong>Anthropic</strong> provides the AI services below. The AI answers switch controls Ask the Desk and written trade analysis. It does not turn off safety checks, league stories or the other features described here.</p>
     <ul>
-      <li><strong>Ask the Desk and written trade analysis.</strong> Only after you switch on <span class="path">AI answers</span> (in Profile, or when Ask the Desk or trade analysis first asks you). Sent: your question, the recent conversation, the league information needed to answer it (rosters, trades, matchups, team names and members’ display names), and your own saved players, followed teams and trade ideas. We don’t save your questions or the answers in our database; a written trade verdict may be saved so it can be shown again. You can switch AI answers off at any time in Profile.</li>
-      <li><strong>The Trash Talk safety check.</strong> Every Trash Talk message is checked for slurs, threats, sexual content and real-world harm before it is posted. Only the message text is sent: not your name, email, league or account. A message the check holds back is kept but never shown to the league; the league’s commissioner can see who sent it. If the check can’t run, the message posts and is marked for the commissioner to look at. This check can’t be turned off, because it keeps abuse out of the league.</li>
-      <li><strong>Story ideas you send to the Desk.</strong> Your idea is sent with your league’s information so the Desk can check it and write it up. The finished story appears on your league’s Desk. Sending an idea always uses AI, whatever your AI answers switch says.</li>
+      <li><strong>Ask the Desk and written trade analysis.</strong> When you allow AI answers, we can send your question, recent conversation, relevant league details (including team names and members’ display names), saved players, followed teams and trade ideas. We don’t keep Ask the Desk questions and answers in our database. We may save a written trade verdict so you can see it again.</li>
+      <li><strong>Trash Talk messages, Desk posts and replies.</strong> Before publishing, we send the text you submit to Anthropic to check for slurs, threats, sexual content and calls for real-world harm. We don’t attach your name, email, league or account details. Anything you type into the text itself is included.
+        <p>If the check flags your words, we keep the submission but hide it from the league. Your commissioner can see who sent it and when. If the check can’t run, we don’t publish your submission. You can try again later. Earlier messages and posts that went through without a check were marked for the commissioner to review.</p>
+      </li>
+      <li><strong>Story ideas.</strong> If you send an idea, we send it with league information to Anthropic to check and write up. An idea chosen for publication appears as a story on your league’s Desk.</li>
       <li><strong>The Desk’s own stories.</strong> League HQ writes Desk stories and game-day stories automatically from each connected league’s information. What is sent includes team names and members’ Sleeper display names. These describe the league as a whole, so they don’t depend on anyone’s AI answers switch.</li>
-      <li><strong>Sleeper trade alerts.</strong> When an alert checks a trade, only the players, draft picks and their values are sent, not member names.</li>
-      <li><strong>Web searches.</strong> To find big NFL stories, and to check players’ current teams in trade analysis, Anthropic’s web search looks up public NFL news. Only public player and team names are searched; no member information is sent.</li>
+      <li><strong>Sleeper trade alerts.</strong> When checking a trade for an alert, we send the players, draft picks and their values. We leave out member names.</li>
+      <li><strong>Web searches.</strong> Anthropic searches public NFL news for major stories and checks which teams players are on for trade analysis. These searches use public player and team names. We leave out member information.</li>
     </ul>
-    <p>Please don’t put sensitive personal information in a question, message or story idea. AI can be wrong: treat its answers as opinion, not fact. Anthropic handles this information under its commercial terms; see <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a>. Turning AI answers off stops new questions being sent; it can’t recall information already sent.</p>
+    <p>Please leave sensitive personal information out of questions, messages, posts and story ideas. Check AI answers before you rely on them. Turning AI answers off stops new questions from going to Anthropic. It can’t recall information already sent. Read <a href="https://www.anthropic.com/legal/privacy">Anthropic’s privacy policy</a> for information about how it handles data.</p>
 
     <h2>Who we share information with</h2>
-    <p>We don’t sell your information or share it for advertising. It is shared only in these ways:</p>
+    <p>We don’t sell your information or share it for advertising.</p>
     <ul>
-      <li><strong>The other members of your league</strong> see what you post there, your team, and your Sleeper display name.</li>
-      <li><strong>Your league’s commissioner</strong> can see how many times each member used the AI features this month, and how much, by name. Commissioners also see Trash Talk reports and messages held back by the safety check.</li>
-      <li><strong>League HQ</strong> sees every Trash Talk report, and can remove the message or remove the person who wrote it from that league’s chat.</li>
+      <li><strong>The other members of your league</strong> see what you publish there, your team and your Sleeper display name.</li>
+      <li><strong>Your league’s commissioner</strong> can see each member’s monthly AI usage by name, including the number and size of requests. This summary does not show what anyone asked.</li>
+      <li><strong>Your league’s commissioner and League HQ</strong> receive reports about Trash Talk messages, Desk posts and replies. They can see who reported the item, the author, the reported content, the reason and any note. They can remove the item. League HQ can also remove the writer from that league’s chat.</li>
       <li><strong>Supabase</strong> runs our accounts, database, photo storage and server programs.</li>
       <li><strong>Anthropic</strong> provides the AI features described above.</li>
       <li><strong>Apple</strong> distributes the iPhone app and delivers notifications.</li>
       <li><strong>Vercel</strong> hosts the League HQ website.</li>
-      <li><strong>Sleeper</strong> is where league information comes from. The app asks Sleeper for the league you connect; your League HQ posts and account are not sent to Sleeper.</li>
-      <li><strong>FantasyCalc</strong> (trade values) and <strong>SportsDataIO</strong> (player photos) supply football data. Our servers send them nothing about you. Your phone loads player photos straight from Sleeper’s and SportsDataIO’s image servers, so they see your phone’s internet (IP) address, as any website you visit does.</li>
+      <li><strong>Sleeper</strong> receives requests for the username or league you connect. Your League HQ posts and sign-in details stay out of those requests.</li>
+      <li><strong>FantasyCalc</strong> provides trade values. Our servers don’t send FantasyCalc information about you. Older versions of the app may load player photos from Sleeper or SportsDataIO. When they do, the image provider receives your device’s internet address.</li>
     </ul>
     <p>We may also share information if the law requires it, or to protect members from abuse.</p>
 
     <h2>How long we keep it, and how it’s protected</h2>
-    <p>Information is sent over encrypted connections. Each member can reach only their own account and the leagues they belong to. We keep your account and posts while your account exists. League information from Sleeper stays with the league, so its history keeps working for the other members. AI-use and security records are kept as long as needed for spending limits, abuse prevention and accounting.</p>
+    <p>League HQ uses encrypted connections. We keep your account and posts while your account exists. Removing a message, post or reply hides it from the league. A copy may stay in our records until you delete your account.</p>
+    <p>League information from Sleeper stays with the league so its history works for other members. We retain AI usage and security records as needed to enforce spending limits, prevent abuse and account for costs.</p>
 
     <h2>Your choices</h2>
     <ul>
-      <li><strong>AI answers</strong>: switch it on or off in <span class="path">Profile → AI answers</span>.</li>
-      <li><strong>Notifications</strong>: choose alerts in <span class="path">Profile → Notifications</span>, or turn them off in your iPhone’s Settings.</li>
-      <li><strong>Trash Talk</strong>: press and hold a message to remove your own, mute a member, or report it.</li>
-      <li><strong>Profile photo</strong>: remove it in Profile at any time.</li>
+      <li>Turn <strong>AI answers</strong> on or off in <span class="path">Profile → AI answers</span>.</li>
+      <li>Choose alerts in <span class="path">Profile → Notifications</span> or turn them off in your iPhone’s Settings.</li>
+      <li><strong>Report or block.</strong> Press and hold a Trash Talk message or open a member’s Desk post. Choose Report or Block on the message, post or reply. Blocking someone hides their Trash Talk messages, Desk posts and replies for you in that league. You can undo it under Blocked.</li>
+      <li>Remove your <strong>profile photo</strong> in Profile at any time.</li>
     </ul>
 
     <h2 id="account-deletion">Deleting your account</h2>
-    <p>Open <span class="path">Profile → Account → Delete account</span>, tap <strong>Delete my account</strong>, then tap again to confirm. It happens straight away and can’t be undone.</p>
-    <p><strong>Deleting removes:</strong> your sign-in (email and password), your profile photo, your link to your team and your Sleeper connection, your Trash Talk messages, reactions, reports and mutes, your Desk posts, replies and story ideas, your trade comments and votes, your saved players, cards, follows, trade ideas and trade verdicts, and your phone alert registration and settings.</p>
-    <p><strong>What stays:</strong> your league and its history, which come from Sleeper and belong to every member (including your team and Sleeper display name there); stories the Desk has already published to the league, including one written from your idea; and AI-use records, with your account removed from them. If you are a league’s only commissioner, the member who has been in that league longest takes over.</p>
+    <p>In <strong>Profile</strong>, scroll to the Account section. Tap <strong>Delete account</strong>, then <strong>Delete my account</strong>, then <strong>Tap again to permanently delete</strong>. If you’re still connecting your first league, use <strong>Delete account</strong> on the setup screen. Deletion can’t be undone.</p>
+    <p><strong>What we remove.</strong> We delete your sign-in, team link, Sleeper verification, and phone alert registration and settings. Your profile photo becomes inaccessible and we request its removal from private storage.</p>
+    <p>We also delete your Trash Talk messages, reactions, reports, blocks, Desk posts, replies, story ideas, earlier trade comments and votes. Your saved players and cards, follows, trade ideas and trade verdicts are removed too.</p>
+    <p><strong>What stays.</strong> Your league keeps its Sleeper history, including your team and Sleeper display name, and the stories the Desk has already published, including any written from your ideas. If you are the only commissioner and other members remain, the longest-standing other member takes over.</p>
+    <p>AI spending records lose the link to your account. To prevent repeated sign-ups from resetting the free allowance, we keep a code made from your email address with each free use. Once you delete your account, a daily cleanup removes each of these records when the use is more than eight days old.</p>
     <p>If you can’t get into the app, email <a href="mailto:jjgcallen11@gmail.com?subject=League%20HQ%20account%20deletion">jjgcallen11@gmail.com</a> from your account’s email address and ask for your account to be deleted.</p>
 
     <h2>Children</h2>
